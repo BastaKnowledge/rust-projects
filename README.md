@@ -1,3 +1,3 @@
-#Rust Projects
+# Rust Projects
 
-##Guessing Game
+## Guessing Game
